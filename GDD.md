@@ -4,7 +4,7 @@
 Minotaur is protecting his maze. Player control maze?
 
 ##**Gameplay Mechanics**#
-waves of enemies. wandering bosses. Real time. Not Social yet. 
+waves of enemies. wandering bosses. Real time. 
 
 ##**Level Design**#
 ?
