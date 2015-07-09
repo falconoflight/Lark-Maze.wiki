@@ -1,13 +1,13 @@
 #**Game Design**#
 
 ##**Objective**#
-Minotaur is protecting his maze.
+Minotaur is protecting his maze. Player control maze?
 
 ##**Gameplay Mechanics**#
-
+waves of enemies. wandering bosses. Real time. Not Social yet. 
 
 ##**Level Design**#
-
+?
 
 #**Technical** #
 
@@ -18,7 +18,8 @@ Minotaur is protecting his maze.
     Gameplay
 
 ##**Controls/Input**#
-
+touch
+swipe?
     
 
 ##**Classes/CCBs**#
@@ -30,11 +31,14 @@ Minotaur is protecting his maze.
         Gameplay
 
    ****Nodes/Sprites****   
-        
+        Lark (Minotaur)
+        PhysicsNode
+Maze Walls
+Enemies
 
 #**MVP Milestones**#
 ##**Week 1 (7/7 - 7/11/2014)**#
-
+create an idea and start working on it?
    
 
 ##**Week 2 (7/14 - 7/18/2014)** - finishing a playable build#
