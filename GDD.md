@@ -1,13 +1,13 @@
 #**Game Design**#
 
 ##**Objective**#
-Minotaur is protecting his maze. Player control maze?
+Minotaur is protecting his maze. Player control maze
 
 ##**Gameplay Mechanics**#
 waves of enemies. wandering bosses. Real time. 
 
 ##**Level Design**#
-?
+
 
 #**Technical** #
 
@@ -39,7 +39,8 @@ Enemies
 #**MVP Milestones**#
 ##**Week 1 (7/7 - 7/11/2014)**#
 create an idea and start working on it?
-   
+make a sprite find a path from start to end. - if not able to find path kill object
+get hit from tower protocol -> dissapear   
 
 ##**Week 2 (7/14 - 7/18/2014)** - finishing a playable build#
 
